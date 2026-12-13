@@ -1,0 +1,1430 @@
+{
+  "students": [
+    {
+      "id": "RVU2026MCA01",
+      "name": "Sahana M",
+      "course": "MCA",
+      "attempt": {
+        "totalScore": 27,
+        "maxScore": 30,
+        "percentage": 90,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 4,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 4,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 4,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 4,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-05T09:00:00+00:00"
+      },
+      "createdAt": "2026-12-05T09:00:00+00:00"
+    },
+    {
+      "id": "RVU2026CSE02",
+      "name": "Aarav Sharma",
+      "course": "BTech CSE",
+      "attempt": {
+        "totalScore": 25,
+        "maxScore": 30,
+        "percentage": 83,
+        "domainScores": {
+          "phishing": {
+            "correct": 3,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 4,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 4,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 4,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-05T10:07:00+00:00"
+      },
+      "createdAt": "2026-12-05T10:07:00+00:00"
+    },
+    {
+      "id": "RVU2026BCA03",
+      "name": "Priya Nair",
+      "course": "BCA",
+      "attempt": {
+        "totalScore": 22,
+        "maxScore": 30,
+        "percentage": 73,
+        "domainScores": {
+          "phishing": {
+            "correct": 3,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 3,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-05T11:14:00+00:00"
+      },
+      "createdAt": "2026-12-05T11:14:00+00:00"
+    },
+    {
+      "id": "RVU2026ECE04",
+      "name": "Rohan Verma",
+      "course": "BTech ECE",
+      "attempt": {
+        "totalScore": 19,
+        "maxScore": 30,
+        "percentage": 63,
+        "domainScores": {
+          "phishing": {
+            "correct": 2,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 3,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 2,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 2,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-06T12:21:00+00:00"
+      },
+      "createdAt": "2026-12-06T12:21:00+00:00"
+    },
+    {
+      "id": "RVU2026ISE05",
+      "name": "Ananya Rao",
+      "course": "BTech ISE",
+      "attempt": {
+        "totalScore": 28,
+        "maxScore": 30,
+        "percentage": 93,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 4,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 4,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 5,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 4,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-06T13:28:00+00:00"
+      },
+      "createdAt": "2026-12-06T13:28:00+00:00"
+    },
+    {
+      "id": "RVU2026BBA06",
+      "name": "Karthik Gowda",
+      "course": "BBA",
+      "attempt": {
+        "totalScore": 15,
+        "maxScore": 30,
+        "percentage": 50,
+        "domainScores": {
+          "phishing": {
+            "correct": 2,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 2,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 1,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 2,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 2,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 2,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-06T14:35:00+00:00"
+      },
+      "createdAt": "2026-12-06T14:35:00+00:00"
+    },
+    {
+      "id": "RVU2026MCA07",
+      "name": "Sneha Kulkarni",
+      "course": "MCA",
+      "attempt": {
+        "totalScore": 24,
+        "maxScore": 30,
+        "percentage": 80,
+        "domainScores": {
+          "phishing": {
+            "correct": 3,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 3,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 4,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 4,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-06T15:42:00+00:00"
+      },
+      "createdAt": "2026-12-06T15:42:00+00:00"
+    },
+    {
+      "id": "RVU2026AIML08",
+      "name": "Vikram Aditya",
+      "course": "BTech AI & ML",
+      "attempt": {
+        "totalScore": 26,
+        "maxScore": 30,
+        "percentage": 87,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 4,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 4,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 4,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-06T16:49:00+00:00"
+      },
+      "createdAt": "2026-12-06T16:49:00+00:00"
+    },
+    {
+      "id": "RVU2026BCOM09",
+      "name": "Meghana Hegde",
+      "course": "BCom",
+      "attempt": {
+        "totalScore": 14,
+        "maxScore": 30,
+        "percentage": 47,
+        "domainScores": {
+          "phishing": {
+            "correct": 2,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 2,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 2,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 2,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 1,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 1,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-07T09:56:00+00:00"
+      },
+      "createdAt": "2026-12-07T09:56:00+00:00"
+    },
+    {
+      "id": "RVU2026BCA10",
+      "name": "Nikhil Shetty",
+      "course": "BCA",
+      "attempt": {
+        "totalScore": 21,
+        "maxScore": 30,
+        "percentage": 70,
+        "domainScores": {
+          "phishing": {
+            "correct": 2,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 3,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-07T10:03:00+00:00"
+      },
+      "createdAt": "2026-12-07T10:03:00+00:00"
+    },
+    {
+      "id": "RVU2026CSE11",
+      "name": "Divya Menon",
+      "course": "BTech CSE",
+      "attempt": {
+        "totalScore": 29,
+        "maxScore": 30,
+        "percentage": 97,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 4,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 4,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 5,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 5,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-07T11:10:00+00:00"
+      },
+      "createdAt": "2026-12-07T11:10:00+00:00"
+    },
+    {
+      "id": "RVU2026DS12",
+      "name": "Pranav Joshi",
+      "course": "BSc Data Science",
+      "attempt": {
+        "totalScore": 23,
+        "maxScore": 30,
+        "percentage": 77,
+        "domainScores": {
+          "phishing": {
+            "correct": 3,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 4,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-07T12:17:00+00:00"
+      },
+      "createdAt": "2026-12-07T12:17:00+00:00"
+    },
+    {
+      "id": "RVU2026ECE13",
+      "name": "Keerthana S",
+      "course": "BTech ECE",
+      "attempt": {
+        "totalScore": 18,
+        "maxScore": 30,
+        "percentage": 60,
+        "domainScores": {
+          "phishing": {
+            "correct": 2,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 2,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 2,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 2,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-07T13:24:00+00:00"
+      },
+      "createdAt": "2026-12-07T13:24:00+00:00"
+    },
+    {
+      "id": "RVU2026MBA14",
+      "name": "Siddharth Malhotra",
+      "course": "MBA",
+      "attempt": {
+        "totalScore": 20,
+        "maxScore": 30,
+        "percentage": 67,
+        "domainScores": {
+          "phishing": {
+            "correct": 3,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 2,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 2,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-07T14:31:00+00:00"
+      },
+      "createdAt": "2026-12-07T14:31:00+00:00"
+    },
+    {
+      "id": "RVU2026MCA15",
+      "name": "Varsha Bhat",
+      "course": "MCA",
+      "attempt": {
+        "totalScore": 25,
+        "maxScore": 30,
+        "percentage": 83,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 3,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 4,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 4,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-07T15:38:00+00:00"
+      },
+      "createdAt": "2026-12-07T15:38:00+00:00"
+    },
+    {
+      "id": "RVU2026CSE16",
+      "name": "Rahul Deshmukh",
+      "course": "BTech CSE",
+      "attempt": {
+        "totalScore": 16,
+        "maxScore": 30,
+        "percentage": 53,
+        "domainScores": {
+          "phishing": {
+            "correct": 2,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 2,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 2,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 2,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 2,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 2,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-08T16:45:00+00:00"
+      },
+      "createdAt": "2026-12-08T16:45:00+00:00"
+    },
+    {
+      "id": "RVU2026BCA17",
+      "name": "Pooja Patil",
+      "course": "BCA",
+      "attempt": {
+        "totalScore": 24,
+        "maxScore": 30,
+        "percentage": 80,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 4,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-08T09:52:00+00:00"
+      },
+      "createdAt": "2026-12-08T09:52:00+00:00"
+    },
+    {
+      "id": "RVU2026AIML18",
+      "name": "Harsha Vardhan",
+      "course": "BTech AI & ML",
+      "attempt": {
+        "totalScore": 27,
+        "maxScore": 30,
+        "percentage": 90,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 4,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 4,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 4,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 4,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-08T10:59:00+00:00"
+      },
+      "createdAt": "2026-12-08T10:59:00+00:00"
+    },
+    {
+      "id": "RVU2026ISE19",
+      "name": "Nandini Murthy",
+      "course": "BTech ISE",
+      "attempt": {
+        "totalScore": 22,
+        "maxScore": 30,
+        "percentage": 73,
+        "domainScores": {
+          "phishing": {
+            "correct": 3,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 3,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-08T11:06:00+00:00"
+      },
+      "createdAt": "2026-12-08T11:06:00+00:00"
+    },
+    {
+      "id": "RVU2026BBA20",
+      "name": "Abhishek Jain",
+      "course": "BBA",
+      "attempt": {
+        "totalScore": 13,
+        "maxScore": 30,
+        "percentage": 43,
+        "domainScores": {
+          "phishing": {
+            "correct": 1,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 1,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 1,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 2,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 2,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 2,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 2,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 2,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-08T12:13:00+00:00"
+      },
+      "createdAt": "2026-12-08T12:13:00+00:00"
+    },
+    {
+      "id": "RVU2026DS21",
+      "name": "Shreya Iyer",
+      "course": "BSc Data Science",
+      "attempt": {
+        "totalScore": 26,
+        "maxScore": 30,
+        "percentage": 87,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 3,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 4,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 4,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 4,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-08T13:20:00+00:00"
+      },
+      "createdAt": "2026-12-08T13:20:00+00:00"
+    },
+    {
+      "id": "RVU2026MCA22",
+      "name": "Chetan Kumar",
+      "course": "MCA",
+      "attempt": {
+        "totalScore": 20,
+        "maxScore": 30,
+        "percentage": 67,
+        "domainScores": {
+          "phishing": {
+            "correct": 3,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 2,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 2,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-08T14:27:00+00:00"
+      },
+      "createdAt": "2026-12-08T14:27:00+00:00"
+    },
+    {
+      "id": "RVU2026CSE23",
+      "name": "Aishwarya Shenoy",
+      "course": "BTech CSE",
+      "attempt": {
+        "totalScore": 28,
+        "maxScore": 30,
+        "percentage": 93,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 4,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 4,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 5,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 4,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-08T15:34:00+00:00"
+      },
+      "createdAt": "2026-12-08T15:34:00+00:00"
+    },
+    {
+      "id": "RVU2026ECE24",
+      "name": "Manoj Naidu",
+      "course": "BTech ECE",
+      "attempt": {
+        "totalScore": 17,
+        "maxScore": 30,
+        "percentage": 57,
+        "domainScores": {
+          "phishing": {
+            "correct": 2,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 2,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 2,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 2,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 2,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-08T16:41:00+00:00"
+      },
+      "createdAt": "2026-12-08T16:41:00+00:00"
+    },
+    {
+      "id": "RVU2026BCA25",
+      "name": "Kavya Reddy",
+      "course": "BCA",
+      "attempt": {
+        "totalScore": 23,
+        "maxScore": 30,
+        "percentage": 77,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 3,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-09T09:48:00+00:00"
+      },
+      "createdAt": "2026-12-09T09:48:00+00:00"
+    },
+    {
+      "id": "RVU2026CYB26",
+      "name": "Darshan Raj",
+      "course": "BTech Cyber Security",
+      "attempt": {
+        "totalScore": 30,
+        "maxScore": 30,
+        "percentage": 100,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 4,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 4,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 5,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 6,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-09T10:55:00+00:00"
+      },
+      "createdAt": "2026-12-09T10:55:00+00:00"
+    },
+    {
+      "id": "RVU2026BCOM27",
+      "name": "Tanvi Agarwal",
+      "course": "BCom",
+      "attempt": {
+        "totalScore": 16,
+        "maxScore": 30,
+        "percentage": 53,
+        "domainScores": {
+          "phishing": {
+            "correct": 2,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 2,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 2,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 2,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 2,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 2,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-09T11:02:00+00:00"
+      },
+      "createdAt": "2026-12-09T11:02:00+00:00"
+    },
+    {
+      "id": "RVU2026ISE28",
+      "name": "Suresh Babu",
+      "course": "BTech ISE",
+      "attempt": {
+        "totalScore": 21,
+        "maxScore": 30,
+        "percentage": 70,
+        "domainScores": {
+          "phishing": {
+            "correct": 2,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 3,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-09T12:09:00+00:00"
+      },
+      "createdAt": "2026-12-09T12:09:00+00:00"
+    },
+    {
+      "id": "RVU2026MBA29",
+      "name": "Deepika Pillai",
+      "course": "MBA",
+      "attempt": {
+        "totalScore": 19,
+        "maxScore": 30,
+        "percentage": 63,
+        "domainScores": {
+          "phishing": {
+            "correct": 2,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 2,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 2,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-09T13:16:00+00:00"
+      },
+      "createdAt": "2026-12-09T13:16:00+00:00"
+    },
+    {
+      "id": "RVU2026MCA30",
+      "name": "Gautam Pai",
+      "course": "MCA",
+      "attempt": {
+        "totalScore": 25,
+        "maxScore": 30,
+        "percentage": 83,
+        "domainScores": {
+          "phishing": {
+            "correct": 4,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 2,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 2,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 3,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 3,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 3,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 4,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 4,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-09T14:23:00+00:00"
+      },
+      "createdAt": "2026-12-09T14:23:00+00:00"
+    },
+    {
+      "id": "RVUM123456",
+      "name": "seeme",
+      "course": "bsc",
+      "attempt": {
+        "totalScore": 14,
+        "maxScore": 30,
+        "percentage": 47,
+        "domainScores": {
+          "phishing": {
+            "correct": 2,
+            "total": 4
+          },
+          "vishing": {
+            "correct": 0,
+            "total": 2
+          },
+          "qr_code": {
+            "correct": 0,
+            "total": 2
+          },
+          "ransomware": {
+            "correct": 1,
+            "total": 4
+          },
+          "social_eng": {
+            "correct": 2,
+            "total": 4
+          },
+          "public_wifi": {
+            "correct": 2,
+            "total": 3
+          },
+          "passwords": {
+            "correct": 3,
+            "total": 5
+          },
+          "ecommerce": {
+            "correct": 4,
+            "total": 6
+          }
+        },
+        "timestamp": "2026-12-09T05:03:37.283522+00:00"
+      },
+      "createdAt": "2026-12-09T05:01:27.593534+00:00"
+    }
+  ]
+}
